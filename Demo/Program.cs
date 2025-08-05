@@ -9,6 +9,7 @@ namespace Demo
     internal class Program  
     {
 
+
         #region spagitti Code
         // static void PrintSeries(typeA type)
         // {
